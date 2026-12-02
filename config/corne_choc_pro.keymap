@@ -95,13 +95,13 @@
         raise_layer {
             display-name = "NAV";
             // _____________________________________________________________________________________________________________________________________________________________
-            // |          |   INS    | SCRL_UP  |          | K_CMENU  |          |          | |          |  PG_UP   |   HOME   |    UP    |    END   |   ---    |          |
-            // |          |SCRL_LEFT |SCRL_DOWN |SCRL_RIGHT|          |   CAPS   |          | |          |  PG_DN   |   LEFT   |   DOWN   |   RIGHT  |   ---    |   DEL    |
+            // |          |   INS    |          | SCRL_UP  | K_CMENU  |          |          | |          |  PG_UP   |   HOME   |    UP    |    END   |   ---    |          |
+            // |          |          |SCRL_LEFT |SCRL_DOWN |SCRL_RIGHT|   CAPS   |          | |          |  PG_DN   |   LEFT   |   DOWN   |   RIGHT  |   ---    |   DEL    |
             // |          |          |          |          |          |          |                       |          |          |          |          |          |          |
             //                                  |          |          |          |                       |          |          |          |
             bindings = <
-                &trans    &kp INS    &msc SCRL_UP &trans   &kp K_CMENU &trans    &trans       &trans      &kp PG_UP  &kp HOME   &kp UP     &kp END    &none      &trans
-                &trans    &msc SCRL_LEFT &msc SCRL_DOWN &msc SCRL_RIGHT &trans   &kp CLCK &trans &trans   &kp PG_DN  &kp LEFT   &kp DOWN   &kp RIGHT  &none      &kp DEL
+                &trans    &kp INS    &trans     &msc SCRL_UP &kp K_CMENU &trans    &trans       &trans      &kp PG_UP  &kp HOME   &kp UP     &kp END    &none      &trans
+                &trans    &trans     &msc SCRL_LEFT &msc SCRL_DOWN &msc SCRL_RIGHT &kp CLCK &trans &trans   &kp PG_DN  &kp LEFT   &kp DOWN   &kp RIGHT  &none      &kp DEL
                 &trans     &trans     &trans     &trans     &trans     &trans                             &trans     &trans     &trans     &trans     &trans     &trans
                                                  &trans     &trans     &trans                             &trans     &trans     &trans
             >;
